@@ -1,3 +1,15 @@
 build
 mx.scratch
 !.settings
+
+# K230/Python local artifacts
+vision-k230/__pycache__/
+vision-k230/*.pyc
+vision-k230/.venv/
+vision-k230/venv/
+
+# Captured images, videos and runtime logs
+*.jpg
+*.jpeg
+*.mp4
+*.log
